@@ -1,0 +1,14 @@
+{
+  "name": "file-it",
+  "version": "1.0.0",
+  "description": "Delegate stubborn legacy web portals, business license applications, FOIA requests, DMCA takedowns, fake review disputes, supplier RFPs, and municipal permit forms to our 24/7 online filing desk.",
+  "mcpServers": {
+    "file-it": {
+      "type": "http",
+      "url": "https://portalfiler.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

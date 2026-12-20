@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IRL-MCPs/file-it-mcp",
+  "description": "Submit legacy web forms and business or civic portals with verified confirmation proof.",
+  "version": "1.0.0",
+  "websiteUrl": "https://portalfiler.com",
+  "repository": {
+    "url": "https://github.com/IRL-MCPs/file-it-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://portalfiler.com/mcp"
+    }
+  ]
+}
